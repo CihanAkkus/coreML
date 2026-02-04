@@ -1,0 +1,25 @@
+# Mac sistemiyle ilgili gereksiz dosyalar
+.DS_Store
+
+# Xcode kullanıcıya özel ayarlar (sizin pencere düzeniniz vs.)
+*.xcuserdatad/
+
+# Derleme dosyaları (Bunlar her bilgisayarda yeniden üretilir, gereksiz yer kaplar)
+DerivedData/
+build/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager (Eğer kullanıyorsanız paketlerin kendisi yüklenmemeli)
+.build/
+
+# Fastlane (Kullanıyorsanız)
+fastlane/report.xml
+fastlane/screenshots
+
+# Diğer gereksiz dosyalar
+*.moved-aside
+*.xccheckout
+*.xcscmblueprint
